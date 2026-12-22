@@ -1,0 +1,1373 @@
+{
+  "cases": [
+    {
+      "case": "flag_constants",
+      "expected": [
+        2147483648,
+        1073741824,
+        3221225472,
+        65536,
+        131072,
+        262144,
+        524288,
+        8,
+        71,
+        1111705600
+      ],
+      "got": [
+        2147483648,
+        1073741824,
+        3221225472,
+        65536,
+        131072,
+        262144,
+        524288,
+        8,
+        71,
+        1111705600
+      ],
+      "pass": true
+    },
+    {
+      "case": "disabled_inner_types",
+      "expected": [
+        [
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          74,
+          75,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          84
+        ],
+        15
+      ],
+      "got": [
+        [
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          74,
+          75,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          84
+        ],
+        15
+      ],
+      "pass": true
+    },
+    {
+      "case": "amendment_gates",
+      "expected": [
+        "temDISABLED",
+        "tesSUCCESS",
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "temDISABLED",
+        "tesSUCCESS",
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "outer_flag_mask",
+      "expected": [
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temINVALID_FLAG"
+      ],
+      "got": [
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temINVALID_FLAG"
+      ],
+      "pass": true
+    },
+    {
+      "case": "outer_preflight_branches",
+      "expected": [
+        "temMALFORMED",
+        "temMALFORMED",
+        "temDISABLED",
+        "temINVALID_FLAG",
+        "temBAD_SRC_ACCOUNT",
+        "temBAD_FEE",
+        "temBAD_SIGNATURE",
+        "temINVALID",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "temMALFORMED",
+        "temMALFORMED",
+        "temDISABLED",
+        "temINVALID_FLAG",
+        "temBAD_SRC_ACCOUNT",
+        "temBAD_FEE",
+        "temBAD_SIGNATURE",
+        "temINVALID",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "mode_popcount",
+      "expected": [
+        "temINVALID_FLAG",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "temINVALID_FLAG"
+      ],
+      "got": [
+        "temINVALID_FLAG",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "temINVALID_FLAG"
+      ],
+      "pass": true
+    },
+    {
+      "case": "inner_count_bounds",
+      "expected": [
+        "temARRAY_EMPTY",
+        "temARRAY_EMPTY",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temARRAY_TOO_LARGE"
+      ],
+      "got": [
+        "temARRAY_EMPTY",
+        "temARRAY_EMPTY",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temARRAY_TOO_LARGE"
+      ],
+      "pass": true
+    },
+    {
+      "case": "inner_duplicate_hash",
+      "expected": [
+        "temREDUNDANT",
+        "tesSUCCESS",
+        "temREDUNDANT"
+      ],
+      "got": [
+        "temREDUNDANT",
+        "tesSUCCESS",
+        "temREDUNDANT"
+      ],
+      "pass": true
+    },
+    {
+      "case": "nested_and_disabled_inners",
+      "expected": [
+        "temINVALID",
+        "temINVALID_INNER_BATCH",
+        "temINVALID_INNER_BATCH",
+        "tesSUCCESS",
+        "temINVALID"
+      ],
+      "got": [
+        "temINVALID",
+        "temINVALID_INNER_BATCH",
+        "temINVALID_INNER_BATCH",
+        "tesSUCCESS",
+        "temINVALID"
+      ],
+      "pass": true
+    },
+    {
+      "case": "inner_flag_required",
+      "expected": [
+        "temINVALID_FLAG",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "temINVALID_FLAG",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "inner_signature_fields",
+      "expected": [
+        "temBAD_SIGNATURE",
+        "temBAD_SIGNER",
+        "temBAD_REGKEY",
+        "temBAD_SIGNATURE",
+        "temBAD_SIGNER",
+        "temBAD_REGKEY",
+        "tesSUCCESS",
+        "temBAD_SIGNATURE"
+      ],
+      "got": [
+        "temBAD_SIGNATURE",
+        "temBAD_SIGNER",
+        "temBAD_REGKEY",
+        "temBAD_SIGNATURE",
+        "temBAD_SIGNER",
+        "temBAD_REGKEY",
+        "tesSUCCESS",
+        "temBAD_SIGNATURE"
+      ],
+      "pass": true
+    },
+    {
+      "case": "inner_fee_rules",
+      "expected": [
+        "tesSUCCESS",
+        "temBAD_FEE",
+        "temBAD_FEE",
+        "temBAD_FEE"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "temBAD_FEE",
+        "temBAD_FEE",
+        "temBAD_FEE"
+      ],
+      "pass": true
+    },
+    {
+      "case": "inner_preflight_wrapping",
+      "expected": [
+        "temINVALID_INNER_BATCH",
+        "temINVALID_INNER_BATCH",
+        "temINVALID_INNER_BATCH",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "temINVALID_INNER_BATCH",
+        "temINVALID_INNER_BATCH",
+        "temINVALID_INNER_BATCH",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "inner_seq_ticket_presence",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temSEQ_AND_TICKET",
+        "temSEQ_AND_TICKET"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temSEQ_AND_TICKET",
+        "temSEQ_AND_TICKET"
+      ],
+      "pass": true
+    },
+    {
+      "case": "duplicate_seq_ticket_by_mode",
+      "expected": [
+        "temREDUNDANT",
+        "temREDUNDANT",
+        "temREDUNDANT",
+        "temREDUNDANT",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temREDUNDANT"
+      ],
+      "got": [
+        "temREDUNDANT",
+        "temREDUNDANT",
+        "temREDUNDANT",
+        "temREDUNDANT",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temREDUNDANT"
+      ],
+      "pass": true
+    },
+    {
+      "case": "preflight_order",
+      "expected": [
+        "temINVALID_FLAG",
+        "temARRAY_EMPTY",
+        "temREDUNDANT",
+        "temBAD_FEE",
+        "temINVALID_INNER_BATCH"
+      ],
+      "got": [
+        "temINVALID_FLAG",
+        "temARRAY_EMPTY",
+        "temREDUNDANT",
+        "temBAD_FEE",
+        "temINVALID_INNER_BATCH"
+      ],
+      "pass": true
+    },
+    {
+      "case": "required_signers",
+      "expected": [
+        [],
+        [
+          "alice"
+        ],
+        [
+          "alice",
+          "bob"
+        ],
+        [],
+        [
+          "alice"
+        ],
+        [
+          "alice"
+        ]
+      ],
+      "got": [
+        [],
+        [
+          "alice"
+        ],
+        [
+          "alice",
+          "bob"
+        ],
+        [],
+        [
+          "alice"
+        ],
+        [
+          "alice"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "batch_signers_validation",
+      "expected": [
+        "temBAD_SIGNER",
+        "tesSUCCESS",
+        "temBAD_SIGNER",
+        "temBAD_SIGNER",
+        "temREDUNDANT",
+        "temARRAY_TOO_LARGE",
+        "temBAD_SIGNER",
+        "tesSUCCESS",
+        "temBAD_SIGNER"
+      ],
+      "got": [
+        "temBAD_SIGNER",
+        "tesSUCCESS",
+        "temBAD_SIGNER",
+        "temBAD_SIGNER",
+        "temREDUNDANT",
+        "temARRAY_TOO_LARGE",
+        "temBAD_SIGNER",
+        "tesSUCCESS",
+        "temBAD_SIGNER"
+      ],
+      "pass": true
+    },
+    {
+      "case": "batch_signer_signature_stage",
+      "expected": [
+        "temBAD_SIGNATURE",
+        "temREDUNDANT",
+        "tesSUCCESS",
+        "temBAD_SIGNER",
+        "temBAD_SIGNER",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "temBAD_SIGNATURE",
+        "temREDUNDANT",
+        "tesSUCCESS",
+        "temBAD_SIGNER",
+        "temBAD_SIGNER",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "check_sign_inner_skip",
+      "expected": [
+        "tesSUCCESS",
+        "temINVALID_FLAG",
+        "normal-check",
+        "normal-check"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "temINVALID_FLAG",
+        "normal-check",
+        "normal-check"
+      ],
+      "pass": true
+    },
+    {
+      "case": "outer_and_batch_signing",
+      "expected": [
+        "tesSUCCESS",
+        "tefMASTER_DISABLED",
+        "tefBAD_AUTH",
+        "tefBAD_AUTH_MASTER",
+        "tefNOT_MULTI_SIGNING",
+        "tefBAD_QUORUM",
+        "tefBAD_SIGNATURE",
+        "tesSUCCESS",
+        "tefBAD_AUTH"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "tefMASTER_DISABLED",
+        "tefBAD_AUTH",
+        "tefBAD_AUTH_MASTER",
+        "tefNOT_MULTI_SIGNING",
+        "tefBAD_QUORUM",
+        "tefBAD_SIGNATURE",
+        "tesSUCCESS",
+        "tefBAD_AUTH"
+      ],
+      "pass": true
+    },
+    {
+      "case": "delegate_interaction",
+      "expected": [
+        "notDelegatable",
+        "temDISABLED",
+        "temBAD_SIGNER",
+        "tesSUCCESS",
+        "tecNO_DELEGATE_PERMISSION",
+        "tesSUCCESS",
+        "tecNO_DELEGATE_PERMISSION",
+        "tesSUCCESS",
+        72,
+        1
+      ],
+      "got": [
+        "notDelegatable",
+        "temDISABLED",
+        "temBAD_SIGNER",
+        "tesSUCCESS",
+        "tecNO_DELEGATE_PERMISSION",
+        "tesSUCCESS",
+        "tecNO_DELEGATE_PERMISSION",
+        "tesSUCCESS",
+        72,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "case": "base_fee_formula",
+      "expected": [
+        40,
+        60,
+        70,
+        50,
+        "INITIAL_XRP",
+        "INITIAL_XRP",
+        "INITIAL_XRP"
+      ],
+      "got": [
+        40,
+        60,
+        70,
+        50,
+        "INITIAL_XRP",
+        "INITIAL_XRP",
+        "INITIAL_XRP"
+      ],
+      "pass": true
+    },
+    {
+      "case": "check_fee_tapbatch",
+      "expected": [
+        "tesSUCCESS",
+        "temBAD_FEE",
+        "temBAD_FEE"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "temBAD_FEE",
+        "temBAD_FEE"
+      ],
+      "pass": true
+    },
+    {
+      "case": "check_seq_proxy",
+      "expected": [
+        "tesSUCCESS",
+        "terPRE_SEQ",
+        "tefPAST_SEQ",
+        "terNO_ACCOUNT",
+        "tesSUCCESS",
+        "terPRE_TICKET",
+        "tefNO_TICKET",
+        "temSEQ_AND_TICKET",
+        "tesSUCCESS",
+        "tefPAST_SEQ",
+        "terPRE_SEQ"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "terPRE_SEQ",
+        "tefPAST_SEQ",
+        "terNO_ACCOUNT",
+        "tesSUCCESS",
+        "terPRE_TICKET",
+        "tefNO_TICKET",
+        "temSEQ_AND_TICKET",
+        "tesSUCCESS",
+        "tefPAST_SEQ",
+        "terPRE_SEQ"
+      ],
+      "pass": true
+    },
+    {
+      "case": "apply_all_or_nothing",
+      "expected": [
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          2,
+          true,
+          [
+            "effect+seq",
+            "effect+seq"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          2,
+          false,
+          [
+            "rolled-back",
+            "rolled-back"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          1,
+          false,
+          [
+            "rolled-back",
+            "rolled-back"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0
+          ],
+          0,
+          false,
+          [
+            "rolled-back",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0
+          ],
+          1,
+          false,
+          [
+            "rolled-back",
+            "not-attempted"
+          ]
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          2,
+          true,
+          [
+            "effect+seq",
+            "effect+seq"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          2,
+          false,
+          [
+            "rolled-back",
+            "rolled-back"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          1,
+          false,
+          [
+            "rolled-back",
+            "rolled-back"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0
+          ],
+          0,
+          false,
+          [
+            "rolled-back",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0
+          ],
+          1,
+          false,
+          [
+            "rolled-back",
+            "not-attempted"
+          ]
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "apply_until_failure",
+      "expected": [
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1,
+            2
+          ],
+          3,
+          true,
+          [
+            "effect+seq",
+            "effect+seq",
+            "seq-only"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          1,
+          true,
+          [
+            "effect+seq",
+            "none",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          2,
+          true,
+          [
+            "effect+seq",
+            "effect+seq"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0
+          ],
+          0,
+          false,
+          [
+            "rolled-back",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0
+          ],
+          1,
+          true,
+          [
+            "seq-only",
+            "not-attempted"
+          ]
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1,
+            2
+          ],
+          3,
+          true,
+          [
+            "effect+seq",
+            "effect+seq",
+            "seq-only"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          1,
+          true,
+          [
+            "effect+seq",
+            "none",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          2,
+          true,
+          [
+            "effect+seq",
+            "effect+seq"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0
+          ],
+          0,
+          false,
+          [
+            "rolled-back",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0
+          ],
+          1,
+          true,
+          [
+            "seq-only",
+            "not-attempted"
+          ]
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "apply_only_one",
+      "expected": [
+        [
+          "tesSUCCESS",
+          [
+            0
+          ],
+          1,
+          true,
+          [
+            "effect+seq",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          1,
+          true,
+          [
+            "none",
+            "effect+seq"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          2,
+          true,
+          [
+            "seq-only",
+            "effect+seq",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          2,
+          true,
+          [
+            "seq-only",
+            "seq-only"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          0,
+          false,
+          [
+            "rolled-back",
+            "rolled-back"
+          ]
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          [
+            0
+          ],
+          1,
+          true,
+          [
+            "effect+seq",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          1,
+          true,
+          [
+            "none",
+            "effect+seq"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          2,
+          true,
+          [
+            "seq-only",
+            "effect+seq",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          2,
+          true,
+          [
+            "seq-only",
+            "seq-only"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          0,
+          false,
+          [
+            "rolled-back",
+            "rolled-back"
+          ]
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "apply_independent",
+      "expected": [
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1,
+            2
+          ],
+          2,
+          true,
+          [
+            "effect+seq",
+            "none",
+            "seq-only"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          0,
+          false,
+          [
+            "rolled-back",
+            "rolled-back"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          1,
+          true,
+          [
+            "none",
+            "effect+seq"
+          ]
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1,
+            2
+          ],
+          2,
+          true,
+          [
+            "effect+seq",
+            "none",
+            "seq-only"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          0,
+          false,
+          [
+            "rolled-back",
+            "rolled-back"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          [
+            0,
+            1
+          ],
+          1,
+          true,
+          [
+            "none",
+            "effect+seq"
+          ]
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "apply_result_surfacing",
+      "expected": [
+        [
+          "tesSUCCESS",
+          "Success",
+          10,
+          990,
+          6,
+          false,
+          [
+            "rolled-back",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          "Success",
+          10,
+          990,
+          6,
+          false,
+          [
+            "rolled-back",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          "Success",
+          10,
+          990,
+          6,
+          false,
+          [
+            "rolled-back",
+            "rolled-back"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          "Success",
+          10,
+          990,
+          6,
+          true,
+          [
+            "seq-only",
+            "none"
+          ]
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          "Success",
+          10,
+          990,
+          6,
+          false,
+          [
+            "rolled-back",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          "Success",
+          10,
+          990,
+          6,
+          false,
+          [
+            "rolled-back",
+            "not-attempted"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          "Success",
+          10,
+          990,
+          6,
+          false,
+          [
+            "rolled-back",
+            "rolled-back"
+          ]
+        ],
+        [
+          "tesSUCCESS",
+          "Success",
+          10,
+          990,
+          6,
+          true,
+          [
+            "seq-only",
+            "none"
+          ]
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "seq_consumption_across_inners",
+      "expected": [
+        [
+          [
+            "tesSUCCESS",
+            "tefPAST_SEQ"
+          ],
+          true,
+          6,
+          []
+        ],
+        [
+          [
+            "tesSUCCESS",
+            "tesSUCCESS"
+          ],
+          true,
+          7,
+          []
+        ],
+        [
+          [
+            "tesSUCCESS",
+            "tefNO_TICKET"
+          ],
+          true,
+          10,
+          []
+        ],
+        [
+          [
+            "tesSUCCESS",
+            "tecUNFUNDED_PAYMENT"
+          ],
+          false,
+          5,
+          []
+        ]
+      ],
+      "got": [
+        [
+          [
+            "tesSUCCESS",
+            "tefPAST_SEQ"
+          ],
+          true,
+          6,
+          []
+        ],
+        [
+          [
+            "tesSUCCESS",
+            "tesSUCCESS"
+          ],
+          true,
+          7,
+          []
+        ],
+        [
+          [
+            "tesSUCCESS",
+            "tefNO_TICKET"
+          ],
+          true,
+          10,
+          []
+        ],
+        [
+          [
+            "tesSUCCESS",
+            "tecUNFUNDED_PAYMENT"
+          ],
+          false,
+          5,
+          []
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "local_checks_and_validity",
+      "expected": [
+        "raw-ok",
+        "raw-too-many",
+        "signers-too-many",
+        "nested-raw",
+        "SigBad",
+        "Valid-legacy",
+        "never-valid-fix"
+      ],
+      "got": [
+        "raw-ok",
+        "raw-too-many",
+        "signers-too-many",
+        "nested-raw",
+        "SigBad",
+        "Valid-legacy",
+        "never-valid-fix"
+      ],
+      "pass": true
+    },
+    {
+      "case": "serialize_batch_layout",
+      "expected": [
+        76,
+        "42434800",
+        65536,
+        2,
+        true,
+        true
+      ],
+      "got": [
+        76,
+        "42434800",
+        65536,
+        2,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "case": "exact_result_codes",
+      "expected": [
+        -299,
+        -295,
+        -289,
+        -282,
+        -281,
+        -277,
+        -276,
+        -275,
+        -273,
+        -272,
+        -264,
+        -263,
+        -253,
+        -252,
+        -250,
+        -199,
+        -196,
+        -190,
+        -188,
+        -186,
+        -185,
+        -184,
+        -183,
+        -180,
+        -99,
+        -96,
+        -92,
+        -88,
+        0,
+        100,
+        136,
+        198
+      ],
+      "got": [
+        -299,
+        -295,
+        -289,
+        -282,
+        -281,
+        -277,
+        -276,
+        -275,
+        -273,
+        -272,
+        -264,
+        -263,
+        -253,
+        -252,
+        -250,
+        -199,
+        -196,
+        -190,
+        -188,
+        -186,
+        -185,
+        -184,
+        -183,
+        -180,
+        -99,
+        -96,
+        -92,
+        -88,
+        0,
+        100,
+        136,
+        198
+      ],
+      "pass": true
+    },
+    {
+      "case": "constants_canonical_sha256_full",
+      "expected": "4ffbec9ba741da48d8578ec222ef1d38f13859f967aec6dbdb4e8b52fec32311",
+      "got": "4ffbec9ba741da48d8578ec222ef1d38f13859f967aec6dbdb4e8b52fec32311",
+      "pass": true
+    }
+  ],
+  "constants_canonical_sha256": "4ffbec9ba741da48d8578ec222ef1d38f13859f967aec6dbdb4e8b52fec32311",
+  "overall_pass": true,
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}
